@@ -24,6 +24,7 @@ Source: [GSoC timeline](https://developers.google.com/open-source/gsoc/timeline)
 | Org | Repo | Status |
 |---|---|---|
 | OWASP OpenCRE | [fork](https://github.com/Ayushharshit1/OpenCRE) | Branch `fix-search-network-error` ready for [issue #1254](https://github.com/OWASP/OpenCRE/issues/1254). Waiting for a maintainer to acknowledge before opening a PR. |
+| Zulip | [fork](https://github.com/Ayushharshit1/zulip) | Forked. Next: install Vagrant, start Docker Desktop, run `vagrant up --provider=docker`, then read the contributing guide and pick an issue with `@zulipbot claim`. |
 | Apache SeaTunnel | — | Cloned and built locally. No issue picked yet. |
 
 Merged pull requests so far: **0**. See [CONTRIBUTIONS.md](CONTRIBUTIONS.md).

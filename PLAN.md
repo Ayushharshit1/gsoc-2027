@@ -6,6 +6,9 @@ Goal: at least 3–5 merged pull requests in one main organization before the ap
 - [x] Shortlist organizations (see ORGS.md)
 - [x] Fork and build OpenCRE; write a fix with tests for issue #1254
 - [x] Build Apache SeaTunnel locally
+- [x] Fork and clone Zulip
+- [ ] Get the Zulip development environment running
+- [ ] Read Zulip's contributing guide and AI use policy
 - [ ] Comment on #1254 and wait for a maintainer to reply
 - [ ] Join the chat for the main and backup organization; introduce myself
 - [ ] Open the first pull request (only after the issue is acknowledged)
